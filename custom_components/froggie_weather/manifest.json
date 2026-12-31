@@ -1,0 +1,16 @@
+{
+    "domain": "froggie_weather",
+    "name": "Froggie Weather",
+    "codeowners": [
+        "@vervio"
+    ],
+    "config_flow": true,
+    "dependencies": [
+        "weather"
+    ],
+    "documentation": "https://github.com/vervio/ha-froggie-weather",
+    "integration_type": "service",
+    "iot_class": "calculated",
+    "issue_tracker": "https://github.com/vervio/ha-froggie-weather/issues",
+    "version": "1.0.0"
+}

@@ -1,0 +1,37 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "This weather entity already has its own frog"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "entity_id": "Weather entity",
+                    "style": "Style"
+                },
+                "data_description": {
+                    "entity_id": "The frog follows the condition and temperature of this entity.",
+                    "style": "The new frog has more scenes for the night and the cold."
+                }
+            },
+            "user": {
+                "data": {
+                    "entity_id": "Weather entity",
+                    "style": "Style"
+                },
+                "data_description": {
+                    "entity_id": "The frog follows the condition and temperature of this entity.",
+                    "style": "The new frog has more scenes for the night and the cold."
+                }
+            }
+        }
+    },
+    "selector": {
+        "style": {
+            "options": {
+                "v1": "Classic (v1)",
+                "v2": "New (v2)"
+            }
+        }
+    }
+}

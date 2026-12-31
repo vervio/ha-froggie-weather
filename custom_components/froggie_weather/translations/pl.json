@@ -1,0 +1,37 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Ta encja pogody ma już swoją żabkę"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "entity_id": "Encja pogody",
+                    "style": "Styl"
+                },
+                "data_description": {
+                    "entity_id": "Żabka dopasowuje się do pogody i temperatury z tej encji.",
+                    "style": "Nowa żabka ma więcej scen na noc i na chłód."
+                }
+            },
+            "user": {
+                "data": {
+                    "entity_id": "Encja pogody",
+                    "style": "Styl"
+                },
+                "data_description": {
+                    "entity_id": "Żabka dopasowuje się do pogody i temperatury z tej encji.",
+                    "style": "Nowa żabka ma więcej scen na noc i na chłód."
+                }
+            }
+        }
+    },
+    "selector": {
+        "style": {
+            "options": {
+                "v1": "Klasyczna (v1)",
+                "v2": "Nowa (v2)"
+            }
+        }
+    }
+}

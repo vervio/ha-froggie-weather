@@ -24,6 +24,6 @@ The Marketplace installs the latest GitHub release. To publish a version:
 
 1. Set `version` in [`manifest.json`](custom_components/froggie_weather/manifest.json) and describe the changes in
    [`CHANGELOG.md`](CHANGELOG.md).
-2. Create a GitHub release with a tag equal to that version, for example `1.0.0`.
+2. Create a GitHub release with that version, preceded by `v`, as the tag and the title, for example `v1.0.0`.
 
 The Marketplace works only with public repositories.

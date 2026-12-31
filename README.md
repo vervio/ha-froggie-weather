@@ -26,11 +26,6 @@ Requires Home Assistant 2026.11 or newer.
 
 The Marketplace also tells you about new versions.
 
-### By hand
-
-1. Copy `custom_components/froggie_weather` to `/config/custom_components/` on your Home Assistant.
-2. Restart Home Assistant.
-
 ### Setup
 
 Go to **Settings → Devices & services → Add integration**, pick **Froggie Weather** and choose a weather entity and a

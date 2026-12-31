@@ -1,4 +1,4 @@
-"""The Froggie Weather integration."""
+"""The Froggy Weather integration."""
 
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import CONF_ENTITY_ID, Platform
@@ -10,7 +10,7 @@ PLATFORMS = [Platform.IMAGE, Platform.SENSOR]
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
-    """Set up Froggie Weather from a config entry."""
+    """Set up Froggy Weather from a config entry."""
 
     @callback
     def follow_rename(event: Event[EventEntityRegistryUpdatedData]) -> None:

@@ -1,10 +1,10 @@
-# Froggie Weather
+# Froggy Weather
 
 A Home Assistant integration that shows the Google weather frog for the weather at your place. Point it at a
 weather entity such as `weather.home` and it creates:
 
-- `sensor.froggie_weather`: the URL of the current picture, for templates, automations and Node-RED;
-- `image.froggie_weather`: the same picture as an image entity, for dashboards.
+- `sensor.froggy_weather`: the URL of the current picture, for templates, automations and Node-RED;
+- `image.froggy_weather`: the same picture as an image entity, for dashboards.
 
 The frog comes in two styles, which you choose in the settings:
 
@@ -18,17 +18,17 @@ Requires Home Assistant 2026.11 or newer.
 
 ### From the Marketplace
 
-[![Open this repository in the Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vervio&repository=ha-froggie-weather&category=integration)
+[![Open this repository in the Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vervio&repository=ha-froggy-weather&category=integration)
 
 1. Use the button above, or go to **Settings → Marketplace**, choose **Add from link** and enter
-   `vervio/ha-froggie-weather`. Home Assistant asks you to connect a GitHub account, if you have not done it yet.
-2. Open **Froggie Weather** and select **Install**.
+   `vervio/ha-froggy-weather`. Home Assistant asks you to connect a GitHub account, if you have not done it yet.
+2. Open **Froggy Weather** and select **Install**.
 
 The Marketplace also tells you about new versions.
 
 ### Setup
 
-Go to **Settings → Devices & services → Add integration**, pick **Froggie Weather** and choose a weather entity and a
+Go to **Settings → Devices & services → Add integration**, pick **Froggy Weather** and choose a weather entity and a
 style.
 
 To change the weather entity or the style later, use **Reconfigure** in the menu of the integration entry.
@@ -37,7 +37,7 @@ To change the weather entity or the style later, use **Reconfigure** in the menu
 
 ```yaml
 type: picture-entity
-entity: image.froggie_weather
+entity: image.froggy_weather
 show_name: false
 show_state: false
 ```
@@ -46,7 +46,7 @@ The image can also be the background of a view, and it changes together with the
 
 ```yaml
 background:
-  image: media-source://image/image.froggie_weather
+  image: media-source://image/image.froggy_weather
   size: contain
   alignment: bottom left
   repeat: no-repeat

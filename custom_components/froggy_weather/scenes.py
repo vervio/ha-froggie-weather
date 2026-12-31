@@ -1,4 +1,4 @@
-"""The choice of a froggie scene hosted by Google."""
+"""The choice of a froggy scene hosted by Google."""
 
 from datetime import date
 from random import Random

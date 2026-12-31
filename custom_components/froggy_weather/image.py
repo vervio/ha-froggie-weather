@@ -6,7 +6,7 @@ from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.util import dt as dt_util
 
-from .entity import FroggieWeatherEntity
+from .entity import FroggyWeatherEntity
 
 
 async def async_setup_entry(
@@ -15,10 +15,10 @@ async def async_setup_entry(
     async_add_entities: AddConfigEntryEntitiesCallback,
 ) -> None:
     """Set up the image of a config entry."""
-    async_add_entities([FroggieWeatherImage(hass, entry)])
+    async_add_entities([FroggyWeatherImage(hass, entry)])
 
 
-class FroggieWeatherImage(FroggieWeatherEntity, ImageEntity):
+class FroggyWeatherImage(FroggyWeatherEntity, ImageEntity):
     """The current scene as a picture."""
 
     _attr_content_type = "image/png"
@@ -26,7 +26,7 @@ class FroggieWeatherImage(FroggieWeatherEntity, ImageEntity):
     def __init__(self, hass: HomeAssistant, entry: ConfigEntry) -> None:
         """Initialize the image."""
         ImageEntity.__init__(self, hass, verify_ssl=True)
-        FroggieWeatherEntity.__init__(self, entry)
+        FroggyWeatherEntity.__init__(self, entry)
 
     @callback
     def _set_url(self, url: str) -> None:

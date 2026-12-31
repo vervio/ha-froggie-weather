@@ -1,4 +1,4 @@
-"""Base entity for the Froggie Weather integration."""
+"""Base entity for the Froggy Weather integration."""
 
 from abc import abstractmethod
 from typing import Any
@@ -31,7 +31,7 @@ from .const import CONF_STYLE, DEFAULT_STYLE, DOMAIN
 from .scenes import scene_url
 
 
-class FroggieWeatherEntity(Entity):
+class FroggyWeatherEntity(Entity):
     """An entity that shows the scene for the weather of its source entity."""
 
     _attr_has_entity_name = True
@@ -46,7 +46,7 @@ class FroggieWeatherEntity(Entity):
         self._attr_device_info = DeviceInfo(
             entry_type=DeviceEntryType.SERVICE,
             identifiers={(DOMAIN, entry.entry_id)},
-            name="Froggie Weather",
+            name="Froggy Weather",
         )
 
     async def async_added_to_hass(self) -> None:

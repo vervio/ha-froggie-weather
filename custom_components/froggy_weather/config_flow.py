@@ -1,4 +1,4 @@
-"""Config flow for the Froggie Weather integration."""
+"""Config flow for the Froggy Weather integration."""
 
 from typing import Any
 
@@ -33,8 +33,8 @@ SCHEMA = probatio.Schema(
 )
 
 
-class FroggieWeatherConfigFlow(ConfigFlow, domain=DOMAIN):
-    """Handle a config flow for Froggie Weather."""
+class FroggyWeatherConfigFlow(ConfigFlow, domain=DOMAIN):
+    """Handle a config flow for Froggy Weather."""
 
     async def async_step_user(
         self, user_input: dict[str, Any] | None = None

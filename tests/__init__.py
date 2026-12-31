@@ -1,1 +1,1 @@
-"""Tests for the Froggie Weather integration."""
+"""Tests for the Froggy Weather integration."""

@@ -1,4 +1,4 @@
-"""Tests for the translations of the Froggie Weather integration."""
+"""Tests for the translations of the Froggy Weather integration."""
 
 import json
 from pathlib import Path
@@ -6,9 +6,9 @@ from typing import Any
 
 import pytest
 
-from custom_components import froggie_weather
+from custom_components import froggy_weather
 
-TRANSLATIONS = Path(froggie_weather.__file__).parent / "translations"
+TRANSLATIONS = Path(froggy_weather.__file__).parent / "translations"
 
 
 def _keys(value: Any, path: str = "") -> set[str]:

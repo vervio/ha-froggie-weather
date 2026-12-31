@@ -5,7 +5,7 @@ from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
-from .entity import FroggieWeatherEntity
+from .entity import FroggyWeatherEntity
 
 
 async def async_setup_entry(
@@ -14,10 +14,10 @@ async def async_setup_entry(
     async_add_entities: AddConfigEntryEntitiesCallback,
 ) -> None:
     """Set up the sensor of a config entry."""
-    async_add_entities([FroggieWeatherSensor(entry)])
+    async_add_entities([FroggyWeatherSensor(entry)])
 
 
-class FroggieWeatherSensor(FroggieWeatherEntity, SensorEntity):
+class FroggyWeatherSensor(FroggyWeatherEntity, SensorEntity):
     """The URL of the current scene as a state."""
 
     @callback

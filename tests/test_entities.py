@@ -17,13 +17,13 @@ from pytest_homeassistant_custom_component.common import (
 )
 from pytest_homeassistant_custom_component.typing import ClientSessionGenerator
 
-from custom_components.froggie_weather.const import CONF_STYLE
-from custom_components.froggie_weather.scenes import scene_url
+from custom_components.froggy_weather.const import CONF_STYLE
+from custom_components.froggy_weather.scenes import scene_url
 
 from .conftest import SOURCE
 
-SENSOR = "sensor.froggie_weather"
-IMAGE = "image.froggie_weather"
+SENSOR = "sensor.froggy_weather"
+IMAGE = "image.froggy_weather"
 NOON = datetime(2026, 6, 15, 12, tzinfo=dt_util.get_time_zone("Europe/Warsaw"))
 
 

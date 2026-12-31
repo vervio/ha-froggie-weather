@@ -5,7 +5,7 @@ from datetime import date, timedelta
 import pytest
 from homeassistant.components import weather
 
-from custom_components.froggie_weather.scenes import STYLES, scene_url
+from custom_components.froggy_weather.scenes import STYLES, scene_url
 
 DAY = date(2026, 12, 31)
 GOOGLE = "https://ssl.gstatic.com/weather/froggie/"

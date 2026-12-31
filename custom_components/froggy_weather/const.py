@@ -1,8 +1,8 @@
-"""Constants for the Froggie Weather integration."""
+"""Constants for the Froggy Weather integration."""
 
 from typing import Final
 
-DOMAIN: Final = "froggie_weather"
+DOMAIN: Final = "froggy_weather"
 
 CONF_STYLE: Final = "style"
 DEFAULT_STYLE: Final = "v2"

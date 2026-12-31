@@ -6,7 +6,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.data_entry_flow import FlowResultType
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
-from custom_components.froggie_weather.const import CONF_STYLE, DOMAIN
+from custom_components.froggy_weather.const import CONF_STYLE, DOMAIN
 
 from .conftest import SOURCE
 

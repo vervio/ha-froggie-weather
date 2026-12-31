@@ -1,11 +1,11 @@
-"""Fixtures for the Froggie Weather tests."""
+"""Fixtures for the Froggy Weather tests."""
 
 import pytest
 from homeassistant.const import CONF_ENTITY_ID
 from homeassistant.core import HomeAssistant
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
-from custom_components.froggie_weather.const import CONF_STYLE, DOMAIN
+from custom_components.froggy_weather.const import CONF_STYLE, DOMAIN
 
 SOURCE = "weather.home"
 

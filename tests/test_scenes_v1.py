@@ -2,7 +2,7 @@
 
 import pytest
 
-from custom_components.froggie_weather.scenes_v1 import (
+from custom_components.froggy_weather.scenes_v1 import (
     IMAGE_URL,
     NIGHT_SCENES,
     SCENES,

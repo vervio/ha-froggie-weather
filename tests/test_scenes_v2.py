@@ -39,10 +39,14 @@ def test_every_scene_is_in_use() -> None:
 @pytest.mark.parametrize("is_day", [True, False])
 @pytest.mark.parametrize("temperature", TEMPERATURES)
 def test_every_condition_has_a_scene(is_day: bool, temperature: float | None) -> None:
-    """No temperature leaves a condition without a picture."""
+    """No temperature leaves a condition with the fallback picture."""
     assert DAY_GROUPS.keys() == NIGHT_GROUPS.keys()
+    fallback = scene_urls("exceptional", is_day=is_day, temperature=temperature)
     for condition in DAY_GROUPS:
-        assert scene_urls(condition, is_day=is_day, temperature=temperature)
+        # The fallback is borrowed from the cloudy weather with extreme temperatures.
+        borrowed = condition == "cloudy" and temperature in (40, -20)
+        urls = scene_urls(condition, is_day=is_day, temperature=temperature)
+        assert (urls == fallback) == borrowed
 
 
 @pytest.mark.parametrize(

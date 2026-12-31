@@ -52,7 +52,7 @@ background:
   closest ones are used. The classic frog has warm clothes only in some sunny and partly cloudy daytime scenes.
 - **Date.** When several scenes fit, one is drawn for the day. It stays the same across updates and restarts, and the
   next day brings a new draw.
-- **Fallback.** A condition without a scene, such as `exceptional`, shows a neutral picture.
+- **Fallback.** A condition without a scene, such as `exceptional`, shows a neutral picture of the frog at home.
 
 Both entities are unavailable while the weather entity is.
 

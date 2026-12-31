@@ -25,6 +25,11 @@ from .const import COLD_MAX, FREEZING_MAX
 
 IMAGE_URL: Final = "https://ssl.gstatic.com/weather/froggie/v2/mobile/sm_l/{scene}.png"
 
+# Google has no neutral scene in this style. The frog at home under a cloudy sky
+# comes closest to one.
+DAY_FALLBACK_SCENE: Final = "122_Cloudy_Day_Extreme_InsideFroggysHome"
+NIGHT_FALLBACK_SCENE: Final = "293_Cloudy_Night_Extreme_InsideFroggysHome"
+
 # Bounds, in °C, of the weather in which the frog stays at home. Google does not
 # publish the temperatures behind the levels, so all the bounds are our choice.
 EXTREME_COLD_MAX: Final = -15
@@ -312,7 +317,7 @@ _SCENES_BY_GROUP: Final = _group(SCENES)
 def scene_urls(
     condition: str, *, is_day: bool, temperature: float | None
 ) -> tuple[str, ...]:
-    """Return the image URLs of all scenes that fit the weather."""
+    """Return the image URLs of all scenes that fit the weather, at least one."""
     groups = (DAY_GROUPS if is_day else NIGHT_GROUPS).get(condition, ())
     for level in _levels(temperature):
         if scenes := [
@@ -321,7 +326,8 @@ def scene_urls(
             for scene in _SCENES_BY_GROUP.get((group, level), ())
         ]:
             return tuple(IMAGE_URL.format(scene=scene) for scene in scenes)
-    return ()
+    fallback = DAY_FALLBACK_SCENE if is_day else NIGHT_FALLBACK_SCENE
+    return (IMAGE_URL.format(scene=fallback),)
 
 
 def _levels(temperature: float | None) -> tuple[str, ...]:

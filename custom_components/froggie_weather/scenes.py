@@ -7,9 +7,6 @@ from typing import Final
 from . import scenes_v1, scenes_v2
 
 STYLES: Final = {"v1": scenes_v1.scene_urls, "v2": scenes_v2.scene_urls}
-FALLBACK_URL: Final = (
-    "https://ssl.gstatic.com/weather/froggie/l/00-neutral-fallback_4x.png"
-)
 
 
 def scene_url(
@@ -21,4 +18,4 @@ def scene_url(
     stable across updates and restarts, and equal for every entity that shows it.
     """
     urls = STYLES[style](condition, is_day=is_day, temperature=temperature)
-    return Random(f"{day.isoformat()} {condition}").choice(urls or (FALLBACK_URL,))
+    return Random(f"{day.isoformat()} {condition}").choice(urls)

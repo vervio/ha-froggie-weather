@@ -22,6 +22,7 @@ from homeassistant.components.weather import (
 from .const import COLD_MAX, FREEZING_MAX
 
 IMAGE_URL: Final = "https://ssl.gstatic.com/weather/froggie/l/{scene}_4x.png"
+FALLBACK_SCENE: Final = "00-neutral-fallback"
 FREEZING_SUFFIX: Final = "_f"
 COLD_SUFFIX: Final = "_c"
 
@@ -190,8 +191,8 @@ NIGHT_SCENES: Final[dict[str, tuple[str, ...]]] = {
 def scene_urls(
     condition: str, *, is_day: bool, temperature: float | None
 ) -> tuple[str, ...]:
-    """Return the image URLs of all scenes that fit the weather."""
-    scenes = SCENES.get(condition, ())
+    """Return the image URLs of all scenes that fit the weather, at least one."""
+    scenes = SCENES.get(condition, (FALLBACK_SCENE,))
     if not is_day:
         scenes = NIGHT_SCENES.get(condition, scenes)
     if suffix := _clothes_suffix(temperature):

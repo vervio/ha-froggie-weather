@@ -18,7 +18,12 @@ The scenes for each weather condition are listed in
 [bignutty/google-weather-icons](https://github.com/bignutty/google-weather-icons) and has gaps in its numbering, because
 Google does not publish the full one. To add a scene, put its file name in `SCENES`.
 
-## Marketplace
+## Releases
 
-The repository has the layout that the Home Assistant Marketplace expects.
-The Marketplace installs only from public repositories, so it works once this one is public and has a GitHub release.
+The Marketplace installs the latest GitHub release. To publish a version:
+
+1. Set `version` in [`manifest.json`](custom_components/froggie_weather/manifest.json) and describe the changes in
+   [`CHANGELOG.md`](CHANGELOG.md).
+2. Create a GitHub release with a tag equal to that version, for example `1.0.0`.
+
+The Marketplace works only with public repositories.

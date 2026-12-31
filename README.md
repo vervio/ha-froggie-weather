@@ -16,10 +16,25 @@ The frog comes in two styles, which you choose in the settings:
 
 Requires Home Assistant 2026.11 or newer.
 
+### From the Marketplace
+
+[![Open this repository in the Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vervio&repository=ha-froggie-weather&category=integration)
+
+1. Use the button above, or go to **Settings → Marketplace**, choose **Add from link** and enter
+   `vervio/ha-froggie-weather`. Home Assistant asks you to connect a GitHub account, if you have not done it yet.
+2. Open **Froggie Weather** and select **Install**.
+
+The Marketplace also tells you about new versions.
+
+### By hand
+
 1. Copy `custom_components/froggie_weather` to `/config/custom_components/` on your Home Assistant.
 2. Restart Home Assistant.
-3. Go to **Settings → Devices & services → Add integration**, pick **Froggie Weather** and choose a weather
-   entity and a style.
+
+### Setup
+
+Go to **Settings → Devices & services → Add integration**, pick **Froggie Weather** and choose a weather entity and a
+style.
 
 To change the weather entity or the style later, use **Reconfigure** in the menu of the integration entry.
 
@@ -56,7 +71,9 @@ background:
 
 Both entities are unavailable while the weather entity is.
 
-## Artwork
+## License and artwork
+
+The code is available under the [MIT License](LICENSE). The license does not cover the pictures.
 
 The frog and its scenes belong to Google. This repository contains only links to the pictures on Google's servers. The
 links are not an official API, so Google can change or remove them at any time. This project is not affiliated with
